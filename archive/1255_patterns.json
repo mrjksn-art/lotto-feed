@@ -1,0 +1,285 @@
+{
+  "round": 1255,
+  "status": "final",
+  "confirmed_at": "2026-12-13T04:54:03.725Z",
+  "official_sha256": "8a71b5e805d11d68a64e52bda8de38332c9d6ff85a0ca0f896208b2fbac47bc9",
+  "experimental_design": "COSMIC CLOCK 20-PATTERN",
+  "reference_time_utc": "2026-12-19T11:35:00Z",
+  "astro_source": "Swiss Ephemeris 2.10 Moshier",
+  "historical_lotto_results_used": false,
+  "input_groups": "A/B/G/D; five games each",
+  "pattern_count": 20,
+  "patterns": [
+    {
+      "pattern_id": "P01",
+      "display_id": "A1",
+      "name": "저번호 1~15 완전 집중",
+      "numbers": [
+        1,
+        2,
+        8,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "pattern_id": "P02",
+      "display_id": "B1",
+      "name": "중번호 16~30 완전 집중",
+      "numbers": [
+        19,
+        20,
+        21,
+        24,
+        27,
+        29
+      ]
+    },
+    {
+      "pattern_id": "P03",
+      "display_id": "G1",
+      "name": "고번호 31~45 완전 집중",
+      "numbers": [
+        32,
+        33,
+        34,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "pattern_id": "P04",
+      "display_id": "D1",
+      "name": "저번호 5개 집중",
+      "numbers": [
+        4,
+        10,
+        11,
+        12,
+        13,
+        43
+      ]
+    },
+    {
+      "pattern_id": "P05",
+      "display_id": "A2",
+      "name": "중번호 5개 집중",
+      "numbers": [
+        16,
+        22,
+        23,
+        28,
+        30,
+        45
+      ]
+    },
+    {
+      "pattern_id": "P06",
+      "display_id": "B2",
+      "name": "고번호 5개 집중",
+      "numbers": [
+        16,
+        34,
+        35,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "pattern_id": "P07",
+      "display_id": "G2",
+      "name": "저·중·고 균형 2:2:2",
+      "numbers": [
+        1,
+        3,
+        25,
+        29,
+        40,
+        41
+      ]
+    },
+    {
+      "pattern_id": "P08",
+      "display_id": "D2",
+      "name": "저·고 양극형 3:0:3",
+      "numbers": [
+        3,
+        9,
+        11,
+        33,
+        35,
+        36
+      ]
+    },
+    {
+      "pattern_id": "P09",
+      "display_id": "A3",
+      "name": "저·중 편중형 3:3:0",
+      "numbers": [
+        9,
+        10,
+        14,
+        24,
+        26,
+        30
+      ]
+    },
+    {
+      "pattern_id": "P10",
+      "display_id": "B3",
+      "name": "중·고 편중형 0:3:3",
+      "numbers": [
+        17,
+        19,
+        25,
+        39,
+        44,
+        45
+      ]
+    },
+    {
+      "pattern_id": "P11",
+      "display_id": "G3",
+      "name": "홀수 6개",
+      "numbers": [
+        7,
+        13,
+        15,
+        21,
+        37,
+        41
+      ]
+    },
+    {
+      "pattern_id": "P12",
+      "display_id": "D3",
+      "name": "짝수 6개",
+      "numbers": [
+        6,
+        20,
+        26,
+        36,
+        38,
+        42
+      ]
+    },
+    {
+      "pattern_id": "P13",
+      "display_id": "A4",
+      "name": "연속번호 3개 이상",
+      "numbers": [
+        4,
+        5,
+        6,
+        15,
+        30,
+        40
+      ]
+    },
+    {
+      "pattern_id": "P14",
+      "display_id": "B4",
+      "name": "서로 다른 연속 2쌍",
+      "numbers": [
+        11,
+        21,
+        25,
+        26,
+        31,
+        32
+      ]
+    },
+    {
+      "pattern_id": "P15",
+      "display_id": "G4",
+      "name": "연속번호 0개",
+      "numbers": [
+        1,
+        7,
+        24,
+        28,
+        36,
+        43
+      ]
+    },
+    {
+      "pattern_id": "P16",
+      "display_id": "D4",
+      "name": "끝자리 3개 이상 동일",
+      "numbers": [
+        8,
+        18,
+        25,
+        27,
+        28,
+        38
+      ]
+    },
+    {
+      "pattern_id": "P17",
+      "display_id": "A5",
+      "name": "이동 15번호 구간 내 6개",
+      "numbers": [
+        6,
+        7,
+        8,
+        10,
+        16,
+        17
+      ]
+    },
+    {
+      "pattern_id": "P18",
+      "display_id": "B5",
+      "name": "소수 4개 이상",
+      "numbers": [
+        5,
+        19,
+        23,
+        31,
+        38,
+        41
+      ]
+    },
+    {
+      "pattern_id": "P19",
+      "display_id": "G5",
+      "name": "번호합 100 이하",
+      "numbers": [
+        2,
+        5,
+        11,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "pattern_id": "P20",
+      "display_id": "D5",
+      "name": "번호합 180 이상",
+      "numbers": [
+        12,
+        14,
+        32,
+        37,
+        42,
+        45
+      ]
+    }
+  ],
+  "validation": {
+    "games": 20,
+    "number_slots": 120,
+    "duplicate_games": 0,
+    "pair_overlap_0": 82,
+    "pair_overlap_1": 108,
+    "pair_overlap_2_or_more": 0,
+    "theoretical_at_least_one_4plus_probability": "227000/8145060",
+    "expected_real_predictive_advantage": "none demonstrated"
+  },
+  "note": "pattern labels refer to different structural constraints, not statistically validated predictive models. No purchase was executed."
+}
